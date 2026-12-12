@@ -62,6 +62,7 @@ scientific-calculator-linux/
 
 
 
+
 ## Platform Downloads & Release Assets
 
 - **This Platform's Release Page**: [https://github.com/souvik-dey-28/scientific-calculator-linux/releases/tag/v1.0.1](https://github.com/souvik-dey-28/scientific-calculator-linux/releases/tag/v1.0.1)
